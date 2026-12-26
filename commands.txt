@@ -1,0 +1,3 @@
+python --version
+pip install jupyter pandas matplotlib ipywidgets
+pip freeze > requirements.txt
